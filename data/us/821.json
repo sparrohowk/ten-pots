@@ -1,0 +1,1 @@
+{"stations":{"USC00486845":{"id":"USC00486845","name":"Old Faithful, WY","lat":44.4569,"elevM":2241,"tMeanC":[-9.6,-8.6,-4.3,0.2,5.5,9.9,14.2,13.3,8.5,2.2,-5.2,-10.2],"rainMm":[53,54,57,61,68,61,32,36,43,58,56,71],"source":"noaa-normals","kind":"cold","someFrost":true}},"zips":{"82190":{"s":"USC00486845","km":16,"label":"82190, United States"}}}

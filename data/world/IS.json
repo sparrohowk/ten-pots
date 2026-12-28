@@ -1,0 +1,1 @@
+{"stations":{"IC000004030":{"id":"IC000004030","lat":64.1269,"elevM":52,"name":"Reykjavik","tMeanC":[0.7,0.7,1.5,4,7,10.1,12,11.4,8.8,5.1,2.3,0.9],"rainMm":[103,110,95,70,68,56,66,84,100,98,105,113],"source":"ghcn","kind":"frost","lastFrost":"05-14","firstFrost":"10-05","someFrost":true}},"cities":{"3413829":{"s":"IC000004030","km":1}}}

@@ -1,0 +1,1 @@
+{"stations":{"SIM00014015":{"id":"SIM00014015","lat":46.0656,"elevM":299,"name":"Ljubljana Bezigrad","tMeanC":[1.2,2.9,7.3,11.7,16.2,20.1,21.9,21.7,16.8,12,6.7,1.6],"rainMm":[65,85,83,97,116,124,122,131,157,153,139,104],"source":"ghcn","kind":"frost","lastFrost":"03-30","firstFrost":"11-03","someFrost":true}},"cities":{"3196359":{"s":"SIM00014015","km":2}}}
