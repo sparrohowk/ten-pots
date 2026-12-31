@@ -1,0 +1,1 @@
+var e=`[\\d.,]*[\\d½¼¾⅓⅔⅛]`,t=`${e}(?:(?:\\s(?:to|or|and)\\s|–)${e})?`,n=RegExp(`(?:${t}[\\s-]?|\\b)(?:cubic\\s(?:foot|feet)|inch(?:es)?|in|gallons?|feet|foot|miles?|°F)\\s\\((${t}[\\s-]?(?:cm|mm|km|m|meters?|liters?|liter|°C))\\)`,`g`);function r(e,t){return t?e.replace(n,(e,n)=>t===`metric`?n:e.slice(0,e.indexOf(`(`)).trimEnd()):e}export{r as t};
