@@ -1,1 +1,1 @@
-{"stations":{},"cities":{"3193044":null}}
+{"stations":{"MJM00013463":{"id":"MJM00013463","lat":42.433,"elevM":50,"name":"Podgorica-Grad","tMeanC":[6.3,7.8,11.6,15.8,20.3,24.9,28.1,28.2,22.9,17.6,11.9,7.5],"rainMm":[437,385,454,239,236,157,88,112,337,367,591,461],"source":"ghcn","gaps":true,"kind":"frost","lastFrost":"02-27","firstFrost":"11-30","someFrost":true}},"cities":{"3193044":{"s":"MJM00013463","km":2}}}

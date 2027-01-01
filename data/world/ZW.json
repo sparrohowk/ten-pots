@@ -1,1 +1,1 @@
-{"stations":{},"cities":{"884979":null,"888710":null,"889453":null,"890299":null,"890422":null,"894701":null,"1085510":null,"1106542":null}}
+{"stations":{"ZI000067775":{"id":"ZI000067775","lat":-17.917,"elevM":1480,"name":"Harare (Kutsaga)","tMeanC":[21.8,21.7,21.2,19.3,17.1,14.9,14.5,16.8,20,21.9,22.4,21.8],"rainMm":null,"source":"ghcn","gaps":true,"kind":"mild","someFrost":true}},"cities":{"884979":null,"888710":null,"889453":null,"890299":{"s":"ZI000067775","km":13},"890422":null,"894701":null,"1085510":{"s":"ZI000067775","km":3},"1106542":{"s":"ZI000067775","km":12}}}

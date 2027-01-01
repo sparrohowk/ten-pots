@@ -1,1 +1,1 @@
-{"stations":{},"cities":{"3352136":null}}
+{"stations":{"WA007401540":{"id":"WA007401540","lat":-22.567,"elevM":1700,"name":"Windhoek","tMeanC":[24.6,23.9,22.9,20.6,18,15.2,14.9,17.4,21.3,23.7,24.2,25],"rainMm":[102,100,87,59,10,1,1,0,6,21,37,56],"source":"ghcn","gaps":true,"kind":"mild","someFrost":true}},"cities":{"3352136":{"s":"WA007401540","km":2}}}
