@@ -1,1 +1,1 @@
-{"stations":{},"cities":{"1645457":null}}
+{"stations":{"NASA1645457":{"id":"NASA1645457","name":"NASA","lat":-8.55861,"elevM":3,"tMeanC":[28.6,28.1,28.5,28.9,28.7,28,27.6,27.9,29.1,30.5,30.9,29.6],"rainMm":null,"source":"nasa","kind":"mild","someFrost":false}},"cities":{"1645457":{"s":"NASA1645457","km":0}}}

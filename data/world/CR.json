@@ -1,1 +1,1 @@
-{"stations":{},"cities":{"3621849":null}}
+{"stations":{"NASA3621849":{"id":"NASA3621849","name":"NASA","lat":9.93388,"elevM":1133,"tMeanC":[20.4,21.4,22.7,23.1,22,21,20.8,20.7,20.4,20,20,20.1],"rainMm":null,"source":"nasa","kind":"mild","someFrost":false}},"cities":{"3621849":{"s":"NASA3621849","km":0}}}

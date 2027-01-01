@@ -1,1 +1,1 @@
-{"stations":{},"cities":{"785842":null}}
+{"stations":{"NASA785842":{"id":"NASA785842","name":"NASA","lat":41.99646,"elevM":247,"tMeanC":[2.6,4,7.8,12.3,17.4,22.2,25.4,26,20.7,15.3,9.5,4],"rainMm":null,"source":"nasa","kind":"frost","lastFrost":"03-28","firstFrost":"11-14","someFrost":true}},"cities":{"785842":{"s":"NASA785842","km":0}}}

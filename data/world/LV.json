@@ -1,1 +1,1 @@
-{"stations":{},"cities":{"456172":null}}
+{"stations":{"NASA456172":{"id":"NASA456172","name":"NASA","lat":56.946,"elevM":6,"tMeanC":[-4.4,-4.6,-0.6,5.6,11,14.9,17.8,17.2,12.9,7,1.8,-2.2],"rainMm":null,"source":"nasa","kind":"frost","lastFrost":"04-28","firstFrost":"10-22","someFrost":true}},"cities":{"456172":{"s":"NASA456172","km":0}}}
