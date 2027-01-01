@@ -1,0 +1,1 @@
+var e=e=>Math.round(e*3.785),t=e=>e.toLowerCase().replace(/\bswiss\b/,`Swiss`);export{e as n,t};
